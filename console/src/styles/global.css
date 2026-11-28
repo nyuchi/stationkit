@@ -1,8 +1,8 @@
 /* Mzizi owns the tokens: this vendored file is the upstream default
    globals.css (21 families, surfaces, type, spacing, radius, motion).
    Change values upstream and re-vendor; never retype a hex here.
-   Re-vendored 2026-11-28 from https://api.mzizi.dev/v1/ui/mzizi-tokens-globals
-   (the registry file n1-tokens/mzizi-tokens-globals.css, unedited). It brings
+   Re-vendored 2026-11-28 from the registry item mzizi-tokens-globals
+   (n1-tokens/mzizi-tokens-globals.css, unedited). It brings
    the Bundu floor as the owner set it on 2026-11-19: a 45px hit region on
    touch and 24px on a desktop (--target-floor), 9px between adjacent controls
    (--space-control-between), 7px between a label and its field, 14px inset.
