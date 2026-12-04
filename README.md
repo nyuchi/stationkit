@@ -114,7 +114,7 @@ _My station improves your forecast. Your station improves mine._
 | ---------------------------------------------------------------- | --------------------------------------------------------------------------- |
 | [weather.mukoko.com](https://weather.mukoko.com)                 | Consumer forecasts; reads the validated observations                        |
 | [weatherstations.nyuchi.com](https://weatherstations.nyuchi.com) | Fleet console — register a station, get credentials, submit manual readings |
-| [nyuchi.com/stationkit](https://www.nyuchi.com/stationkit)           | Product page and pilot signup                                               |
+| [nyuchi.com/stationkit](https://www.nyuchi.com/stationkit)       | Product page and pilot signup                                               |
 | [bundu.org](https://bundu.org)                                   | The foundation that governs the data commons                                |
 | [open-meteo.com](https://open-meteo.com)                         | Where validated observations are published onward                           |
 
