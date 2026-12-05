@@ -7,7 +7,7 @@
 ![Status](https://img.shields.io/badge/repo-specification%20only-lightgrey?style=flat-square)
 ![Target hardware](https://img.shields.io/badge/ESP32--C3-ESP--IDF%20v5.x-E7352C?style=flat-square&logo=espressif&logoColor=white)
 
-**Product page:** [nyuchi.com/stationkit](https://nyuchi.com/stationkit) | **Pilot signup:** [nyuchi.com/stationkit/signup](https://nyuchi.com/stationkit/signup) | **Station console:** [weatherstations.nyuchi.com](https://weatherstations.nyuchi.com) | **Forecasts:** [weather.mukoko.com](https://weather.mukoko.com)
+**Product page:** [nyuchi.com/stationkit](https://www.nyuchi.com/stationkit) | **Pilot signup:** [nyuchi.com/stationkit/signup](https://www.nyuchi.com/stationkit/signup) | **Station console:** [weatherstations.nyuchi.com](https://weatherstations.nyuchi.com) | **Forecasts:** [weather.mukoko.com](https://weather.mukoko.com)
 
 ---
 
@@ -19,7 +19,7 @@ today is a licence, the org lint gate, the station console under `console/`, and
 
 That is not a gap in the product — the network is live, it is just built
 elsewhere for now. The parts that run in production are the pilot signup on
-[nyuchi.com](https://nyuchi.com/stationkit/signup), the fleet console at
+[nyuchi.com](https://www.nyuchi.com/stationkit/signup), the fleet console at
 [weatherstations.nyuchi.com](https://weatherstations.nyuchi.com), and the
 station ingest at `weather-ingest.nyuchi.com`. This repo is the home reserved
 for the device side: the ESP-IDF firmware and the open hardware designs.
@@ -95,7 +95,7 @@ and [#4](https://github.com/nyuchi/stationkit/issues/4) exist to confirm.
 Two tiers are planned: **Basic** (temperature, humidity and pressure from a
 BME280) and **Full** (adds a tipping-bucket rain gauge, anemometer and vane,
 capacitive soil moisture, and an optional UV sensor). Indicative kit prices are
-on the [product page](https://nyuchi.com/stationkit); delivered price into
+on the [product page](https://www.nyuchi.com/stationkit); delivered price into
 Zimbabwe depends on freight and duty, and pilot hosting is subsidised.
 
 ## Why it is open
@@ -114,7 +114,7 @@ _My station improves your forecast. Your station improves mine._
 | ---------------------------------------------------------------- | --------------------------------------------------------------------------- |
 | [weather.mukoko.com](https://weather.mukoko.com)                 | Consumer forecasts; reads the validated observations                        |
 | [weatherstations.nyuchi.com](https://weatherstations.nyuchi.com) | Fleet console — register a station, get credentials, submit manual readings |
-| [nyuchi.com/stationkit](https://nyuchi.com/stationkit)           | Product page and pilot signup                                               |
+| [nyuchi.com/stationkit](https://www.nyuchi.com/stationkit)       | Product page and pilot signup                                               |
 | [bundu.org](https://bundu.org)                                   | The foundation that governs the data commons                                |
 | [open-meteo.com](https://open-meteo.com)                         | Where validated observations are published onward                           |
 

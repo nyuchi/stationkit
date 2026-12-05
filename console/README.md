@@ -1,6 +1,6 @@
 # StationKit console
 
-The fleet console for [StationKit](https://nyuchi.com/stationkit), a Nyuchi
+The fleet console for [StationKit](https://www.nyuchi.com/stationkit), a Nyuchi
 product: register a weather station, get its credentials once, see the setup
 text for Wunderground and Ecowitt hardware, log manual readings from an analog
 station, and check status. It is served at `weatherstations.nyuchi.com`.
